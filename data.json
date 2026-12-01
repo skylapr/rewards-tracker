@@ -12985,6 +12985,11 @@
     "timestamp": "2026-12-01T05:30:32.076Z"
   },
   {
+    "profile": "10-FR83",
+    "points": 8666,
+    "timestamp": "2026-12-01T05:30:36.059Z"
+  },
+  {
     "profile": "16-FA20",
     "points": 8029,
     "timestamp": "2026-12-01T05:30:39.071Z"
@@ -13058,5 +13063,10 @@
     "profile": "6-KHYS",
     "points": 9103,
     "timestamp": "2026-12-01T05:32:23.195Z"
+  },
+  {
+    "profile": "10-FR83",
+    "points": 8753,
+    "timestamp": "2026-12-01T05:32:28.878Z"
   }
 ]
