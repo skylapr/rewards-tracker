@@ -12760,6 +12760,11 @@
     "timestamp": "2026-11-30T11:17:20.698Z"
   },
   {
+    "profile": "9-RO25",
+    "points": 6474,
+    "timestamp": "2026-11-30T11:17:25.772Z"
+  },
+  {
     "profile": "8-SITO",
     "points": 7736,
     "timestamp": "2026-11-30T11:17:25.806Z"
@@ -12963,5 +12968,10 @@
     "profile": "1-XU69",
     "points": 8701,
     "timestamp": "2026-12-01T05:30:22.109Z"
+  },
+  {
+    "profile": "9-RO25",
+    "points": 6648,
+    "timestamp": "2026-12-01T05:30:24.059Z"
   }
 ]
