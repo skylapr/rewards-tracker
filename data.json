@@ -13060,6 +13060,11 @@
     "timestamp": "2026-12-02T12:08:27.983Z"
   },
   {
+    "profile": "11-WE82",
+    "points": 4581,
+    "timestamp": "2026-12-02T12:08:30.992Z"
+  },
+  {
     "profile": "3-TU06",
     "points": 6489,
     "timestamp": "2026-12-02T12:08:36.183Z"
@@ -13133,5 +13138,10 @@
     "profile": "8-SITO",
     "points": 8645,
     "timestamp": "2026-12-02T12:10:09.187Z"
+  },
+  {
+    "profile": "11-WE82",
+    "points": 4591,
+    "timestamp": "2026-12-02T12:10:12.783Z"
   }
 ]
