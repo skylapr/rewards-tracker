@@ -13095,6 +13095,11 @@
     "timestamp": "2026-12-02T12:08:57.946Z"
   },
   {
+    "profile": "16-FA20",
+    "points": 8203,
+    "timestamp": "2026-12-02T12:09:00.952Z"
+  },
+  {
     "profile": "6-KHYS",
     "points": 9190,
     "timestamp": "2026-12-02T12:09:05.947Z"
@@ -13153,5 +13158,10 @@
     "profile": "3-TU06",
     "points": 7050,
     "timestamp": "2026-12-02T12:10:25.287Z"
+  },
+  {
+    "profile": "16-FA20",
+    "points": 8754,
+    "timestamp": "2026-12-02T12:10:28.031Z"
   }
 ]
