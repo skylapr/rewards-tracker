@@ -13240,6 +13240,11 @@
     "timestamp": "2026-12-03T07:42:58.414Z"
   },
   {
+    "profile": "8-SITO",
+    "points": 8732,
+    "timestamp": "2026-12-03T07:43:01.587Z"
+  },
+  {
     "profile": "17-TH5F",
     "points": 6980,
     "timestamp": "2026-12-03T07:43:07.610Z"
@@ -13318,5 +13323,10 @@
     "profile": "5-TU79",
     "points": 5190,
     "timestamp": "2026-12-03T07:44:23.138Z"
+  },
+  {
+    "profile": "8-SITO",
+    "points": 8821,
+    "timestamp": "2026-12-03T07:44:29.247Z"
   }
 ]
