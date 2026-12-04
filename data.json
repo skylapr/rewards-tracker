@@ -13425,6 +13425,11 @@
     "timestamp": "2026-12-04T07:35:33.953Z"
   },
   {
+    "profile": "2-PORT",
+    "points": 8863,
+    "timestamp": "2026-12-04T07:35:33.959Z"
+  },
+  {
     "profile": "16-FA20",
     "points": 9025,
     "timestamp": "2026-12-04T07:35:42.936Z"
@@ -13473,6 +13478,11 @@
     "profile": "17-TH5F",
     "points": 7311,
     "timestamp": "2026-12-04T07:36:44.146Z"
+  },
+  {
+    "profile": "2-PORT",
+    "points": 8940,
+    "timestamp": "2026-12-04T07:36:52.887Z"
   },
   {
     "profile": "4-NG11",
