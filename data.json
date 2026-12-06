@@ -13845,6 +13845,11 @@
     "timestamp": "2026-12-06T11:31:40.329Z"
   },
   {
+    "profile": "2-PORT",
+    "points": 9461,
+    "timestamp": "2026-12-06T11:31:44.316Z"
+  },
+  {
     "profile": "21-CC32",
     "points": 7568,
     "timestamp": "2026-12-06T11:31:50.339Z"
@@ -13903,5 +13908,10 @@
     "profile": "5-TU79",
     "points": 5962,
     "timestamp": "2026-12-06T11:35:11.630Z"
+  },
+  {
+    "profile": "2-PORT",
+    "points": 9549,
+    "timestamp": "2026-12-06T11:35:25.942Z"
   }
 ]
