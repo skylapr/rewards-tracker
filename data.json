@@ -13850,6 +13850,11 @@
     "timestamp": "2026-12-06T11:31:44.316Z"
   },
   {
+    "profile": "4-NG11",
+    "points": 6941,
+    "timestamp": "2026-12-06T11:31:47.316Z"
+  },
+  {
     "profile": "21-CC32",
     "points": 7568,
     "timestamp": "2026-12-06T11:31:50.339Z"
@@ -13918,5 +13923,10 @@
     "profile": "2-PORT",
     "points": 9549,
     "timestamp": "2026-12-06T11:35:25.942Z"
+  },
+  {
+    "profile": "4-NG11",
+    "points": 7028,
+    "timestamp": "2026-12-06T11:36:01.480Z"
   }
 ]
