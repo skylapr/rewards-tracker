@@ -14370,6 +14370,11 @@
     "timestamp": "2026-12-08T09:24:16.046Z"
   },
   {
+    "profile": "21-CC32",
+    "points": 8096,
+    "timestamp": "2026-12-08T09:24:17.152Z"
+  },
+  {
     "profile": "17-TH5F",
     "points": 8238,
     "timestamp": "2026-12-08T09:24:20.974Z"
@@ -14413,5 +14418,15 @@
     "profile": "8-SITO",
     "points": 10032,
     "timestamp": "2026-12-08T09:25:34.296Z"
+  },
+  {
+    "profile": "21-CC32",
+    "points": 8099,
+    "timestamp": "2026-12-09T09:24:31.858Z"
+  },
+  {
+    "profile": "21-CC32",
+    "points": 8129,
+    "timestamp": "2026-12-09T09:24:32.803Z"
   }
 ]
