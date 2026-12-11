@@ -14700,6 +14700,11 @@
     "timestamp": "2026-12-10T05:34:51.342Z"
   },
   {
+    "profile": "3-TU06",
+    "points": 8641,
+    "timestamp": "2026-12-10T05:34:52.250Z"
+  },
+  {
     "profile": "16-FA20",
     "points": 10319,
     "timestamp": "2026-12-10T05:34:52.816Z"
@@ -14723,6 +14728,11 @@
     "profile": "17-TH5F",
     "points": 8538,
     "timestamp": "2026-12-11T06:01:45.719Z"
+  },
+  {
+    "profile": "3-TU06",
+    "points": 8728,
+    "timestamp": "2026-12-11T06:01:46.666Z"
   },
   {
     "profile": "11-WE82",
@@ -14763,5 +14773,10 @@
     "profile": "5-TU79",
     "points": 6833,
     "timestamp": "2026-12-11T06:03:29.326Z"
+  },
+  {
+    "profile": "3-TU06",
+    "points": 9883,
+    "timestamp": "2026-12-11T06:03:39.180Z"
   }
 ]
