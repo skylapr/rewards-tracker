@@ -14735,6 +14735,11 @@
     "timestamp": "2026-12-11T06:01:46.666Z"
   },
   {
+    "profile": "2-PORT",
+    "points": 10271,
+    "timestamp": "2026-12-11T06:01:50.766Z"
+  },
+  {
     "profile": "1-XU69",
     "points": 12126,
     "timestamp": "2026-12-11T06:01:52.266Z"
@@ -14798,6 +14803,11 @@
     "profile": "1-XU69",
     "points": 12268,
     "timestamp": "2026-12-11T06:03:51.809Z"
+  },
+  {
+    "profile": "2-PORT",
+    "points": 10428,
+    "timestamp": "2026-12-11T06:03:58.242Z"
   },
   {
     "profile": "6-KHYS",
