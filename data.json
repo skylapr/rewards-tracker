@@ -14710,6 +14710,11 @@
     "timestamp": "2026-12-10T05:34:52.816Z"
   },
   {
+    "profile": "22-BM82",
+    "points": 8223,
+    "timestamp": "2026-12-10T05:34:55.669Z"
+  },
+  {
     "profile": "7-SH69",
     "points": 9740,
     "timestamp": "2026-12-10T05:34:55.872Z"
@@ -14768,6 +14773,11 @@
     "profile": "10-FR83",
     "points": 11094,
     "timestamp": "2026-12-11T06:02:02.827Z"
+  },
+  {
+    "profile": "22-BM82",
+    "points": 8310,
+    "timestamp": "2026-12-11T06:02:04.726Z"
   },
   {
     "profile": "8-SITO",
@@ -14848,5 +14858,10 @@
     "profile": "16-FA20",
     "points": 10465,
     "timestamp": "2026-12-11T06:05:22.656Z"
+  },
+  {
+    "profile": "22-BM82",
+    "points": 8416,
+    "timestamp": "2026-12-11T06:05:34.897Z"
   }
 ]
