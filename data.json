@@ -15395,6 +15395,11 @@
     "timestamp": "2026-12-16T09:39:52.108Z"
   },
   {
+    "profile": "4-NG11",
+    "points": 8665,
+    "timestamp": "2026-12-16T09:39:54.131Z"
+  },
+  {
     "profile": "6-KHYS",
     "points": 12265,
     "timestamp": "2026-12-16T09:40:05.074Z"
@@ -15443,5 +15448,10 @@
     "profile": "22-BM82",
     "points": 9251,
     "timestamp": "2026-12-16T09:41:17.734Z"
+  },
+  {
+    "profile": "4-NG11",
+    "points": 8742,
+    "timestamp": "2026-12-16T09:41:32.146Z"
   }
 ]
