@@ -16280,6 +16280,11 @@
     "timestamp": "2026-12-21T09:36:16.756Z"
   },
   {
+    "profile": "2-PORT",
+    "points": 13322,
+    "timestamp": "2026-12-21T09:36:19.766Z"
+  },
+  {
     "profile": "11-WE82",
     "points": 9358,
     "timestamp": "2026-12-21T09:36:21.687Z"
@@ -16388,6 +16393,11 @@
     "profile": "11-WE82",
     "points": 9455,
     "timestamp": "2026-12-22T05:33:14.309Z"
+  },
+  {
+    "profile": "2-PORT",
+    "points": 13496,
+    "timestamp": "2026-12-22T05:33:16.315Z"
   },
   {
     "profile": "4-NG11",
