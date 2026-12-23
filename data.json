@@ -16570,6 +16570,11 @@
     "timestamp": "2026-12-23T09:35:27.113Z"
   },
   {
+    "profile": "17-TH5F",
+    "points": 11961,
+    "timestamp": "2026-12-23T09:35:34.228Z"
+  },
+  {
     "profile": "6-KHYS",
     "points": 311,
     "timestamp": "2026-12-23T09:35:35.215Z"
@@ -16648,5 +16653,10 @@
     "profile": "8-SITO",
     "points": 12766,
     "timestamp": "2026-12-23T09:37:22.088Z"
+  },
+  {
+    "profile": "17-TH5F",
+    "points": 11962,
+    "timestamp": "2026-12-23T09:37:26.473Z"
   }
 ]
