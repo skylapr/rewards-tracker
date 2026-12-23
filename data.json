@@ -16590,6 +16590,11 @@
     "timestamp": "2026-12-23T09:35:38.060Z"
   },
   {
+    "profile": "16-FA20",
+    "points": 306,
+    "timestamp": "2026-12-23T09:35:40.399Z"
+  },
+  {
     "profile": "8-SITO",
     "points": 12689,
     "timestamp": "2026-12-23T09:35:43.166Z"
@@ -16668,5 +16673,10 @@
     "profile": "6-KHYS",
     "points": 398,
     "timestamp": "2026-12-23T09:37:28.557Z"
+  },
+  {
+    "profile": "16-FA20",
+    "points": 393,
+    "timestamp": "2026-12-23T09:37:57.195Z"
   }
 ]
