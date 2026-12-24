@@ -16390,6 +16390,16 @@
     "timestamp": "2026-12-22T05:33:05.440Z"
   },
   {
+    "profile": "21-CC32",
+    "points": 11618,
+    "timestamp": "2026-12-22T05:33:08.314Z"
+  },
+  {
+    "profile": "21-CC32",
+    "points": 11705,
+    "timestamp": "2026-12-22T05:33:09.270Z"
+  },
+  {
     "profile": "16-FA20",
     "points": 165,
     "timestamp": "2026-12-22T05:33:11.320Z"
@@ -16570,6 +16580,16 @@
     "timestamp": "2026-12-23T09:35:27.113Z"
   },
   {
+    "profile": "21-CC32",
+    "points": 11792,
+    "timestamp": "2026-12-23T09:35:29.159Z"
+  },
+  {
+    "profile": "21-CC32",
+    "points": 11879,
+    "timestamp": "2026-12-23T09:35:30.054Z"
+  },
+  {
     "profile": "17-TH5F",
     "points": 11961,
     "timestamp": "2026-12-23T09:35:34.228Z"
@@ -16703,5 +16723,10 @@
     "profile": "8-SITO",
     "points": 12863,
     "timestamp": "2026-12-24T05:37:32.260Z"
+  },
+  {
+    "profile": "21-CC32",
+    "points": 11966,
+    "timestamp": "2026-12-24T05:37:37.727Z"
   }
 ]
