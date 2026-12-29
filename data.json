@@ -17695,6 +17695,11 @@
     "timestamp": "2026-12-29T11:34:26.853Z"
   },
   {
+    "profile": "2-PORT",
+    "points": 1588,
+    "timestamp": "2026-12-29T11:34:28.881Z"
+  },
+  {
     "profile": "5-TU79",
     "points": 10342,
     "timestamp": "2026-12-29T11:34:32.859Z"
@@ -17783,5 +17788,10 @@
     "profile": "6-KHYS",
     "points": 1716,
     "timestamp": "2026-12-29T11:36:30.815Z"
+  },
+  {
+    "profile": "2-PORT",
+    "points": 1672,
+    "timestamp": "2026-12-29T11:36:46.605Z"
   }
 ]
