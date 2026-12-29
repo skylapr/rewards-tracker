@@ -17540,6 +17540,11 @@
     "timestamp": "2026-12-28T12:15:45.259Z"
   },
   {
+    "profile": "8-SITO",
+    "points": 507,
+    "timestamp": "2026-12-28T12:16:00.803Z"
+  },
+  {
     "profile": "6-KHYS",
     "points": 1455,
     "timestamp": "2026-12-28T12:16:01.336Z"
@@ -17618,5 +17623,10 @@
     "profile": "21-CC32",
     "points": 13194,
     "timestamp": "2026-12-29T11:33:50.816Z"
+  },
+  {
+    "profile": "8-SITO",
+    "points": 604,
+    "timestamp": "2026-12-29T11:34:02.870Z"
   }
 ]
