@@ -17815,6 +17815,11 @@
     "timestamp": "2026-12-30T09:34:59.507Z"
   },
   {
+    "profile": "8-SITO",
+    "points": 778,
+    "timestamp": "2026-12-30T09:35:00.403Z"
+  },
+  {
     "profile": "17-TH5F",
     "points": 13371,
     "timestamp": "2026-12-30T09:35:04.816Z"
@@ -17883,5 +17888,10 @@
     "profile": "11-WE82",
     "points": 11185,
     "timestamp": "2026-12-30T09:36:28.426Z"
+  },
+  {
+    "profile": "8-SITO",
+    "points": 865,
+    "timestamp": "2026-12-30T09:36:34.325Z"
   }
 ]
